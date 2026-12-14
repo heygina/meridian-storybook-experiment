@@ -1,0 +1,34 @@
+.search-facet {
+	.panel-body {
+
+		> ul:last-child {
+			margin-bottom: 0;
+		}
+
+		.panel-body {
+			padding: 0;
+		}
+	}
+
+	.facet-value:not(:last-child) {
+		margin-bottom: 1rem;
+	}
+
+	.facet-clear-btn {
+		color: $text-secondary;
+		font-size: $font-size-xs;
+		margin-bottom: 1rem;
+	}
+}
+
+.portlet-search-results {
+	.taglib-asset-tags-summary,
+	.taglib-asset-categories-summary {
+
+		.label {
+			background-color: $gray-100;
+			border-color: $gray-100;
+			color: $gray-700;
+		}
+	}
+}

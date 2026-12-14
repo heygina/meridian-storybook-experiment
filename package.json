@@ -1,0 +1,27 @@
+{
+  "name": "meridian-storybook-experiment",
+  "version": "0.1.0",
+  "description": "Meridian Storybook (experiment): Storybook for the Liferay Meridian theme",
+  "scripts": {
+    "build:meridian": "node scripts/build-meridian.mjs",
+    "sync:meridian": "node scripts/sync-meridian.mjs && node scripts/build-meridian.mjs",
+    "storybook": "npm run build:meridian && storybook dev -p 6006",
+    "build-storybook": "npm run build:meridian && storybook build -o storybook-static"
+  },
+  "devDependencies": {
+    "@clayui/css": "^3.167.0",
+    "@storybook/addon-a11y": "^11.0.5",
+    "@storybook/addon-docs": "^11.0.5",
+    "@storybook/html-vite": "^11.0.5",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "sass": "^1.109.0",
+    "storybook": "^11.0.5",
+    "vite": "^8.4.2"
+  },
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=20.19"
+  }
+}

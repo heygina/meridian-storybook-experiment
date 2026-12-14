@@ -1,0 +1,17 @@
+$component-action: (
+	color: $gray-600,
+	hover: (
+		background-color: $gray-100,
+	),
+	focus: (
+		background-color: $gray-100,
+	),
+	active: (
+		background-color: $gray-200,
+	),
+);
+
+$component-action-sm: (
+	height: $btn-monospaced-size-xs,
+	width: $btn-monospaced-size-xs,
+);
